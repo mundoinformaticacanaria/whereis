@@ -12,7 +12,7 @@
 
 ## Contrato aprobado
 1. Consulta **individual** autorizada: mostrar «Actualizando…» en la lista y progreso en mapa; permite iniciar otras consultas individuales mientras la primera sigue pendiente; impide duplicar la consulta del mismo dispositivo hasta terminar. Sin cancelación manual: respuesta o timeout, cuyo umbral/ejecución decide TECH LEAD.
-2. **Actualizar todos** inicia consultas faltantes de dispositivos autorizados, conserva las que ya están en curso y no duplica destinos; resultados individualizados «Actualizando/Actualizado/Error» y resumen final («N actualizados, M con error»). Si no hay elegibles, botón visible **deshabilitado** con explicación.
+2. **Actualizar todos** conserva el snapshot completo de elegibles e intenta consultas faltantes mientras G está activa dentro del plazo absoluto, con excepción D08-CA11 (#175/B), conserva las que ya están en curso y no duplica destinos; resultados individualizados «Actualizando/Actualizado/Error» y resumen final («N actualizados, M con error»). Si no hay elegibles, botón visible **deshabilitado** con explicación.
 3. Éxito individual: el mapa se centra en posición nueva; actualización de varios/todos: mantener encuadre; fallo individual: conservar encuadre y error, «Whereis» permite ir a última posición existente.
 4. Dispositivo consultante **sin Internet**: aviso persistente «Sin conexión a Internet» mientras dure; deshabilitar refrescos hasta recuperar conexión, no encolarlos ni ejecutar al volver; posición anterior sigue visible.
 5. Dispositivo emisor **sin conexión**: intento falla y no queda pendiente para ejecución al reconectar. Si el estado «sin conexión» puede verificarse, mostrar «Dispositivo sin conexión»; si no, mensaje genérico «No se ha podido actualizar la ubicación». Timeout muestra mensaje genérico, no detalle técnico; reintento solo manual.
@@ -75,3 +75,20 @@ No prometer precisión, recepción de notificaciones, verificación exacta de es
 | **UX-CGQ-04** | Revocar/bloquear/eliminar/reinstalar, invalidar identidad o permiso, timeout individual o callback tardío | No exponer nueva posición ilegítima, no recentrar ni resucitar G/datos; aplicar D-06/A y SEG fail-closed |
 
 **Pendiente técnico:** correlación y resolución determinista de carreras, plazo efectivo no numérico y validación de Android por TECH LEAD/ARQUITECTO. Estos oráculos no son resultados de pruebas ni aprobación de baseline, seguridad operativa o merge.
+
+
+## #175/B CONFIRMADA — plazo absoluto y cobertura excepcional incompleta (#177)
+
+[Decisión expresa PROPIETARIO](https://github.com/mundoinformaticacanaria/whereis/issues/175#issuecomment-7337421582). Mantener snapshot completo y deadline G absoluto efectivo, sin reinicio ni ampliación. Intentar cada elegible mientras G activa y verificable; PREPARADA no equivale a emisión, intento local no acredita entrega remota ni captura. Q preexistente reutilizada sin duplicación ni renovar su plazo. Excepcionalmente, destinatario no emitido por plazo/capacidad queda terminal con error explícito «No intentado: se agotó el plazo de actualización» o causa real divulgable, distinto del timeout de Q emitida. Cuenta como finalizado/error, nunca éxito ni Q enviada. Progreso finalizados/total y resumen con no intentados, sin recortar snapshot sistemáticamente ni divulgar identidades retiradas. G terminal congela resumen, no emite ni encola; nueva G solo por gesto manual con revalidación. No alterar #114/B, #120/B, #132/A, D-06/A ni SEG. Duración/capacidad concretas no aprobadas.
+
+### G175 — aceptación futura, NO EJECUTADA
+| ID | Estímulo | Resultado exigido |
+|---|---|---|
+| G175-01 | N=0, sin red o identidad no verificable | No nueva emisión ni cola; botón/aviso según contrato. |
+| G175-02 | N dentro de presupuesto, red y permisos vigentes | Intento local real por elegible antes del deadline; distinguir entrega/captura/resultado; reutilizar Q emitida sin renovar plazo. PREPARADA no cuenta. |
+| G175-03 | N excede presupuesto | Mantener total del snapshot; al vencer declarar individualmente no intentados por plazo/capacidad, nunca Q enviadas ni éxito; sin recorte sistemático. |
+| G175-04 | Suspensión Android o pérdida de red durante G | No emisión tras terminal ni por reconexión automática, no ampliar plazo; registrar causa real y cobertura incompleta como excepción B cuando proceda. |
+| G175-05 | Revocación/borrado antes de despacho | No emitir; resumen sin identidad no divulgable; callback tardío no revive G ni datos retirados. |
+| G175-06 | Cancelación separada durante G | Botón global deshabilitado, resumen terminal congelado; Q individual autónoma conserva #132/A y #114/B, sin recentrado ni recuento posterior. Nueva G solo por gesto y revalidación. |
+
+TECH LEAD debe justificar dominio operativo y cobertura y conciliar ADR #112/#122; QA independiente del HEAD final pendiente. No prueba Android/red ni decisión de duración, implementación o merge.
