@@ -31,3 +31,21 @@ CRM, QA y otros repositorios no se modifican. No se cambia identidad del runner 
 Primera beta #186: ambas apps abiertas aprobado, comunicación/ubicación reales como criterio futuro; no autoriza recoger ubicaciones en preparación. Sin adopción de mapa/proveedor, código/build, permisos, licencias, infraestructura, servicios, gasto, integración o release.
 
 Siguiente responsable: TECH LEAD para completar evidencia del medio y expediente de bootstrap, y coordinar QA documental del HEAD de esta PR. Este cambio no modifica política heartbeat ni automatizaciones.
+
+## Enmienda aprobada — QA único, modalidades independientes (22/12/2026)
+
+Decisión expresa del PROPIETARIO recibida por TECH LEAD para incorporar exclusivamente a PR #187. **QA sigue siendo un solo rol y una sola label**, no se crean equipos, recurrencias o colas paralelas.
+
+| Modalidad del mismo rol QA | Alcance |
+|---|---|
+| QA Chat/Work documental | Requisitos, documentación y contraste de evidencia ya existente; dictamen limitado al documento/SHA, sin atribuir ejecución nueva. |
+| QA CODEX en Ubuntu WSL local | Compilación, ejecución real de pruebas benignas/regresiones y validación técnica de código, en sesión y copia distintas del programador. La instancia revisora no puede haber participado como autora de la entrega; cambiar solo el prompt no acredita independencia. |
+| PROPIETARIO, fuera del rol QA | Conserva validación funcional en dispositivos reales. Una QA técnica o documental no sustituye esa aceptación ni autoriza recoger ubicaciones. |
+
+Esta enmienda **SUPERSEDE la restricción histórica que reservaba toda QA de código CODEX exclusivamente a un chat conversacional**. El autor sigue sin poder autorrevisarse. Un CODEX revisor realmente independiente es una modalidad del rol QA, no una nueva identidad PROGRAMADOR ni un permiso de implementación.
+
+**Coordinación:** TECH LEAD deja un único handoff inequívoco con modalidad, alcance, HEAD/base, criterios, medios permitidos y retorno. Solo Dot invoca la modalidad correspondiente ante ese handoff, conforme a gobernanza; no se crean recurrencias independientes ni encargos duplicados. Usar modelo económico bajo dentro de los medios ya autorizados, sin ampliar permisos por coste. Esta decisión no cambia el modelo/esfuerzo de este turno ni instala/configura herramientas.
+
+**Medio QA comunicado por Dot:** copia local dedicada, distinta del checkout de programación, main limpio y SHA local igual a remoto `3212773e2dba2246358cf9e7b8d4d2294ba27707`, Codex CLI 0.171.0. Evidencia atribuida a Dot, no repetida por TECH LEAD; sin publicar rutas locales privadas. No acredita SDK, sandbox, permisos Git desde el agente, ejecución de pruebas, disponibilidad de dependencias ni aislamiento efectivo por sí sola.
+
+Antes de QA ejecutable deben acreditarse el entorno exacto, separación, checkout/artefacto por SHA y medios/autorizaciones aplicables. Falta de medio o independencia = BLOQUEADO, sin inventar PASS. Sin GCP, ampliación de permisos, infraestructura, servicios, licencias, gasto, CI, implementación ni merge. Se conservan E0 y gates #28/#24/#41/#42. La PR #187 es documental: su siguiente revisión corresponde a **QA Chat/Work documental independiente**, no a ejecución técnica WSL.
