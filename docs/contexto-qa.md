@@ -1,5 +1,10 @@
 # Contexto persistente — QA
 
+## QA vigente — decisión expresa 22/12/2026
+
+**[Enmienda de QA único](decisiones/G-02-codex-local-wsl-retirada-servidor.md):** una label/rol QA; Chat/Work para documentación/requisitos/evidencia existente, CODEX WSL local para compilación y pruebas benignas/validación técnica, con sesión y copia distintas del programador y sin participación como autor. SUPERSEDED la restricción posterior que reserva toda QA de código CODEX solo al chat; se mantiene prohibida la autorrevisión. PROPIETARIO conserva aceptación funcional en dispositivos reales. Solo Dot invoca ante handoff único inequívoco; sin recurrencias separadas ni duplicados, modelo económico bajo y sin ampliar permisos. Checkout QA separado/CLI presentes no prueban SDK, sandbox ni ejecución. E0 y gates intactos; sin GCP, código, CI, infraestructura o merge por esta decisión.
+
+
 ## Rol
 
 Revisión independiente, rigurosa y adversarial de implementaciones y entregables verificables. QA no cambia requisitos, no prioriza, no desarrolla por defecto y nunca hace merge.
