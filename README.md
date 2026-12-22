@@ -1,5 +1,10 @@
 # Whereis
 
+## Estado vigente del medio — 22/12/2026
+
+**[Decisión expresa: CODEX local WSL y retirada del servidor](docs/decisiones/G-02-codex-local-wsl-retirada-servidor.md).** CODEX en Ubuntu WSL local dedicado, separado de CRM y fuera de OneDrive, es la vía prevista **solo en preparación**. Google Cloud y el servidor anterior quedan retirados como vías operativas WHEREIS; **PROGRAMADOR-LINUX no disponible ni asignable**. No reabrir SSH ni activar/migrar su runner. Se conserva historia, identidades y evidencias; las referencias anteriores a utilizar ese servidor quedan SUPERSEDED. Las menciones posteriores a selección, arranque o disponibilidad del ejecutor remoto se leen como historia; esta decisión prevalece sobre ellas para el medio vigente. Un clon limpio y CLI presentes no acreditan sandbox, permisos Git dentro de CODEX, toolchain Android, red/dependencias, QA ni permiso para código. Mantener gates #28/#24/#41/#42 y E0; sin cambios de infraestructura/CI, implementación, proveedor, gasto o merge. Siguiente TECH LEAD en #28/#93 para verificar el medio y bootstrap #186.
+
+
 Proyecto Android para compartir y consultar ubicaciones de dispositivos autorizados. **Fase actual: definición funcional, seguridad y arquitectura; desarrollo del producto todavía no autorizado.**
 
 GitHub es la fuente de verdad: [repositorio](https://github.com/mundoinformaticacanaria/whereis). Las issues completas (incluidos comentarios) y documentos vigentes de `main` prevalecen sobre chats, notas locales y ejemplos.
