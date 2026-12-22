@@ -7,4 +7,5 @@
 2026-12-22T20:04:34Z [Atlantic/Canary 2026-12-22T20:04:34+00:00] PROGRAMADOR #186 intervencion=codex-186-20261222T200433Z FIN BLOQUEADO — no consta paquete/manifiesto/huella oficial Platform-Tools 37.0.3 ni bytes de transferencias posteriores para verificar el presupuesto acumulado ≤3 GB; build no ejecutado.
 2026-12-22T20:35:10Z [Atlantic/Canary 2026-12-22T20:35:10+00:00] PROGRAMADOR #186 intervencion=codex-186-20261222T203510Z INICIO
 2026-12-22T20:36:34Z [Atlantic/Canary 2026-12-22T20:36:34+00:00] PROGRAMADOR #186 intervencion=codex-186-20261222T203510Z FIN BLOQUEADO — `:app:compileDebugNavigationResources` exit1; falta `com.android.tools.build:aapt2:8.13.2-14304508` en caché offline.
-2026-12-22T21:04:28Z [Atlantic/Canary 2026-12-22T21:04:28+00:00] PROGRAMADOR #186 intervencion=codex-186-20261222T210428Z INICIO
+2026-12-22T21:04:28Z [Atlantic/Canary 2026-12-22T21:04:28Z] PROGRAMADOR #186 intervencion=codex-186-20261222T210428Z INICIO
+2026-12-22T21:05:12Z [Atlantic/Canary 2026-12-22T21:05:12+00:00] PROGRAMADOR #186 intervencion=codex-186-20261222T210428Z FIN BLOQUEADO — control RX del proceso no imponible; `unshare -n` denegado y sin manifiesto agrupado con límite por fichero/total; no se inició red ni Gradle online.
