@@ -1,5 +1,15 @@
 # G-02 — Orquestación de PROGRAMADOR-LINUX, Codex y ChatGPT
 
+## QA vigente — decisión expresa 22/12/2026
+
+**[Enmienda de QA único](G-02-codex-local-wsl-retirada-servidor.md):** una label/rol QA; Chat/Work para documentación/requisitos/evidencia existente, CODEX WSL local para compilación y pruebas benignas/validación técnica, con sesión y copia distintas del programador y sin participación como autor. SUPERSEDED la restricción posterior que reserva toda QA de código CODEX solo al chat; se mantiene prohibida la autorrevisión. PROPIETARIO conserva aceptación funcional en dispositivos reales. Solo Dot invoca ante handoff único inequívoco; sin recurrencias separadas ni duplicados, modelo económico bajo y sin ampliar permisos. Checkout QA separado/CLI presentes no prueban SDK, sandbox ni ejecución. E0 y gates intactos; sin GCP, código, CI, infraestructura o merge por esta decisión.
+
+
+## Estado vigente del medio — 22/12/2026
+
+**[Decisión expresa: CODEX local WSL y retirada del servidor](G-02-codex-local-wsl-retirada-servidor.md).** CODEX en Ubuntu WSL local dedicado, separado de CRM y fuera de OneDrive, es la vía prevista **solo en preparación**. Google Cloud y el servidor anterior quedan retirados como vías operativas WHEREIS; **PROGRAMADOR-LINUX no disponible ni asignable**. No reabrir SSH ni activar/migrar su runner. Se conserva historia, identidades y evidencias; las referencias anteriores a utilizar ese servidor quedan SUPERSEDED. Las menciones posteriores a selección, arranque o disponibilidad del ejecutor remoto se leen como historia; esta decisión prevalece sobre ellas para el medio vigente. Un clon limpio y CLI presentes no acreditan sandbox, permisos Git dentro de CODEX, toolchain Android, red/dependencias, QA ni permiso para código. Mantener gates #28/#24/#41/#42 y E0; sin cambios de infraestructura/CI, implementación, proveedor, gasto o merge. Siguiente TECH LEAD en #28/#93 para verificar el medio y bootstrap #186.
+
+
 - **Fecha original:** 17/10/2026.
 - **Enmiendas materiales:** 18/10/2026, identidad Linux en [#28](https://github.com/mundoinformaticacanaria/whereis/issues/28); 25/10/2026, ejecutor formal ARQUITECTO aprobado en [#37](https://github.com/mundoinformaticacanaria/whereis/issues/37#issuecomment-6395244289).
 - **Estado:** `CONFIRMADO` para distribución de funciones, identidades lógicas y política de labels; integraciones técnicas, permisos, baselines y gates concretos siguen `PENDIENTE`.

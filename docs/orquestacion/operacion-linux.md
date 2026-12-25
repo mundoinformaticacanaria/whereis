@@ -1,5 +1,10 @@
 # Operación del ejecutor Linux — documentación y recuperación
 
+## Estado vigente del medio — 22/12/2026
+
+**[Decisión expresa: CODEX local WSL y retirada del servidor](../decisiones/G-02-codex-local-wsl-retirada-servidor.md).** CODEX en Ubuntu WSL local dedicado, separado de CRM y fuera de OneDrive, es la vía prevista **solo en preparación**. Google Cloud y el servidor anterior quedan retirados como vías operativas WHEREIS; **PROGRAMADOR-LINUX no disponible ni asignable**. No reabrir SSH ni activar/migrar su runner. Se conserva historia, identidades y evidencias; las referencias anteriores a utilizar ese servidor quedan SUPERSEDED. **Todo el contenido posterior de esta página describe el entorno retirado: conservación histórica, no instrucciones de ejecución ni migración.** Un clon limpio y CLI presentes no acreditan sandbox, permisos Git dentro de CODEX, toolchain Android, red/dependencias, QA ni permiso para código. Mantener gates #28/#24/#41/#42 y E0; sin cambios de infraestructura/CI, implementación, proveedor, gasto o merge. Siguiente TECH LEAD en #28/#93 para verificar el medio y bootstrap #186.
+
+
 Relacionado con [#28](https://github.com/mundoinformaticacanaria/whereis/issues/28). Inspección: 19/10/2026. Clasificación: **RUTINARIA**, conservación factual de documentación y evidencias; no cambia autorizaciones.
 
 ## Fuente de verdad y conservación
