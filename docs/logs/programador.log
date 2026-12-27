@@ -12,3 +12,4 @@
 2026-12-22T21:07:45Z [Atlantic/Canary 2026-12-22T21:07:45+00:00] PROGRAMADOR #186 intervencion=codex-186-20261222T210745Z INICIO
 2026-12-22T21:59:07Z [Atlantic/Canary 2026-12-22T21:59:07+00:00] PROGRAMADOR #186 intervencion=codex-186-20261222T210745Z FIN COMPLETADO — guard RX delta 107422095 bytes; build/lint offline OK; PR DRAFT #188 head 805e0bea1b2ce65a482954dc623351812f4f99fc; APK SHA256 b56442dc05717aceac9ea6d520f1f65dea243ed49638e083249946e722aa90d5; siguiente QA independiente.
 2026-12-27T11:38:17Z [Atlantic/Canary 2026-12-27T11:38:17+00:00] PROGRAMADOR #186 intervencion=codex-186-20261227T113817Z INICIO
+2026-12-27T11:42:16Z [Atlantic/Canary 2026-12-27T11:42:16+00:00] PROGRAMADOR #186 intervencion=codex-186-20261227T113817Z FIN BLOQUEADO — preflight `--offline` no pudo resolver `org.jetbrains.kotlin.jvm:org.jetbrains.kotlin.jvm.gradle.plugin:2.3.10` en la cache Dev; no se creó rama/código. Siguiente acción: TECH LEAD evalúa provisión autorizada del marker.
