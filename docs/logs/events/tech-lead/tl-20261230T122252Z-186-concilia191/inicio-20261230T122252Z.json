@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-30T12:22:52Z",
+  "timestamp_canary": "2026-12-30T12:22:52+00:00",
+  "issue": 186,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20261230T122252Z-186-concilia191",
+  "act_id": "inicio-20261230T122252Z",
+  "type": "INICIO",
+  "result": "Conciliar transición QA y delimitar preparación de integración sin merge",
+  "evidence": {
+    "cut_commit": "5598a915069add81a74ab812bc64ac8c20f09074",
+    "transition_commit": "100449a7755285c51d7a043c54ac92096cdcfdd4"
+  }
+}
