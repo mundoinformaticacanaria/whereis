@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-30T12:24:59Z",
+  "timestamp_canary": "2026-12-30T12:24:59+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20261230T122459Z-188-expediente",
+  "act_id": "inicio-20261230T122459Z",
+  "type": "INICIO",
+  "result": "Preparar expediente individual integración bootstrap sin merge",
+  "evidence": {
+    "head": "805e0bea1b2ce65a482954dc623351812f4f99fc",
+    "candidate": "370a6c0837b1c137bac197d0a4ede7e9223fb07f",
+    "base": "23dae090daecaa7596dc37f562e45fcbbc69ee20"
+  }
+}
