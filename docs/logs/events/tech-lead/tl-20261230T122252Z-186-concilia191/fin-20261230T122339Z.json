@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-30T12:23:39Z",
+  "timestamp_canary": "2026-12-30T12:23:39+00:00",
+  "issue": 186,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20261230T122252Z-186-concilia191",
+  "act_id": "fin-20261230T122339Z",
+  "type": "FIN",
+  "result": "Conciliación documental QA191 aceptada; siguiente preparación individual integración188 sin merge",
+  "evidence": {
+    "issue_comment": "https://github.com/mundoinformaticacanaria/whereis/issues/186#issuecomment-8220734259",
+    "transition_commit": "100449a7755285c51d7a043c54ac92096cdcfdd4"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20261230T122252Z-186-concilia191/inicio-20261230T122252Z.json"
+  }
+}
