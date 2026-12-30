@@ -1,3 +1,5 @@
+> **Propuesta material30/12/2026, NO ACTIVADA:** la autorización de registros independientes y su transición están en [protocolo-registros-independientes.md](docs/logs/protocolo-registros-independientes.md). Tras validación independiente y conciliación explícita sustituiría las futuras escrituras compartidas por actos nuevos. El texto anterior de esta PR conserva el régimen de retención autorizado; no autoriza reintentar operaciones rechazadas ni activar el nuevo procedimiento. APTO de SHA anterior no heredable.
+
 # Instrucciones operativas del repositorio
 
 ## Propósito
