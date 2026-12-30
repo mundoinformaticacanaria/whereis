@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-30T12:20:54Z",
+  "timestamp_canary": "2026-12-30T12:20:54+00:00",
+  "issue": 186,
+  "role": "QA",
+  "intervention_id": "qa-20261229T170351Z-186-pr191",
+  "act_id": "transicion-20261230T122054Z-qa-documental",
+  "type": "TRANSICION",
+  "result": "actuación detenida; cierre operativo histórico no acreditado; conciliación de transición",
+  "attribution": "La evidencia técnica original pertenece a QA CODEX. Este acto registra únicamente una conciliación documental del mismo rol QA; no es ejecución técnica nueva ni FIN retroactivo. El INICIO legado permanece sin FIN.",
+  "evidence": {
+    "cut_commit": "5598a915069add81a74ab812bc64ac8c20f09074",
+    "protocol_head": "577f2b21bb081d6cdb9d895a0d8c2b912ac4cb7b",
+    "technical_verdict": "https://github.com/mundoinformaticacanaria/whereis/pull/191#issuecomment-8193427034",
+    "technical_head": "3837edba4e4eacb9337d17e452a1b865e39f695a",
+    "technical_base": "805e0bea1b2ce65a482954dc623351812f4f99fc"
+  },
+  "references": {
+    "original_start": {
+      "path": "docs/logs/qa.log",
+      "blob": "21c4e7a145ae54e0fbda82e18a06e3391b2d1edf",
+      "timestamp_utc": "2026-12-29T17:03:51Z",
+      "intervention_id": "qa-20261229T170351Z-186-pr191",
+      "executor": "QA CODEX"
+    },
+    "rejection_stop": "https://github.com/mundoinformaticacanaria/whereis/issues/38#issuecomment-8193729882",
+    "activation_decision": "https://github.com/mundoinformaticacanaria/whereis/issues/38#issuecomment-8220594292",
+    "handoff": "https://github.com/mundoinformaticacanaria/whereis/issues/186#issuecomment-8220594688"
+  }
+}
