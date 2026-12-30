@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-30T12:25:50Z",
+  "timestamp_canary": "2026-12-30T12:25:50+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20261230T122459Z-188-expediente",
+  "act_id": "fin-20261230T122550Z",
+  "type": "FIN",
+  "result": "Expediente individual preparado; autorización propietario pendiente; no merge",
+  "evidence": {
+    "head": "805e0bea1b2ce65a482954dc623351812f4f99fc",
+    "candidate": "370a6c0837b1c137bac197d0a4ede7e9223fb07f"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20261230T122459Z-188-expediente/inicio-20261230T122459Z.json"
+  }
+}
