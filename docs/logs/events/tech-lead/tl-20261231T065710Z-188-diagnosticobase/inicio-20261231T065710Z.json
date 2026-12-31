@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-31T06:57:10Z",
+  "timestamp_canary": "2026-12-31T06:57:10+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20261231T065710Z-188-diagnosticobase",
+  "act_id": "inicio-20261231T065710Z",
+  "type": "INICIO",
+  "result": "Diagnóstico read-only de base PR/evento frente a main",
+  "evidence": {
+    "run_id": 52919386461
+  }
+}
