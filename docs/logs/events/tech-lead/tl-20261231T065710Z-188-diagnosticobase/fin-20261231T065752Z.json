@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-31T06:57:52Z",
+  "timestamp_canary": "2026-12-31T06:57:52+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20261231T065710Z-188-diagnosticobase",
+  "act_id": "fin-20261231T065752Z",
+  "type": "FIN",
+  "result": "Diagnóstico base: sin solución read-only garantizada; sincronización legítima propuesta requiere autorización y QA nuevo SHA",
+  "evidence": {
+    "run_id": 52919386461
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20261231T065710Z-188-diagnosticobase/inicio-20261231T065710Z.json"
+  }
+}
