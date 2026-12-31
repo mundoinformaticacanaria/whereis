@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-31T06:56:03Z",
+  "timestamp_canary": "2026-12-31T06:56:03+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20261231T065510Z-188-integracion",
+  "act_id": "fin-20261231T065603Z",
+  "type": "FIN",
+  "result": "BLOQUEADO: check natural propio falla por scanner ausente en base antigua del evento; sin merge",
+  "evidence": {
+    "run": "https://github.com/mundoinformaticacanaria/whereis/actions/runs/52919386461",
+    "head": "805e0bea1b2ce65a482954dc623351812f4f99fc"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20261231T065510Z-188-integracion/inicio-20261231T065510Z.json"
+  }
+}
