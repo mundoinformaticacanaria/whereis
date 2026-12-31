@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2026-12-31T06:55:10Z",
+  "timestamp_canary": "2026-12-31T06:55:10+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20261231T065510Z-188-integracion",
+  "act_id": "inicio-20261231T065510Z",
+  "type": "INICIO",
+  "result": "Integración individual autorizada condicionada",
+  "evidence": {
+    "authorization_time": "2026-12-31T06:53:30Z",
+    "head": "805e0bea1b2ce65a482954dc623351812f4f99fc"
+  }
+}
