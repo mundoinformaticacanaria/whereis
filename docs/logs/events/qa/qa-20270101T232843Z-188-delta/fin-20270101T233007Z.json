@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-01T23:30:07Z",
+  "timestamp_canary": "2027-01-01T23:30:07+00:00",
+  "issue": 188,
+  "role": "QA",
+  "intervention_id": "qa-20270101T232843Z-188-delta",
+  "act_id": "fin-20270101T233007Z",
+  "type": "FIN",
+  "result": "APTO DOCUMENTAL DEL DELTA; sin nueva ejecución técnica; devolución a TECH LEAD.",
+  "evidence": [
+    "https://github.com/mundoinformaticacanaria/whereis/pull/188#issuecomment-8293601784",
+    "e6fe97bb90c3e9370fff88d3ffb619ac7ff87667"
+  ],
+  "references": {
+    "start_commit": "692ff1e8a45ee14d447c182e6bad80a96a294782",
+    "start_path": "docs/logs/events/qa/qa-20270101T232843Z-188-delta/inicio-20270101T232843Z.json"
+  }
+}
