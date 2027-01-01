@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-01T23:34:23Z",
+  "timestamp_canary": "2027-01-01T23:34:23+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270101T233406Z-191-expediente",
+  "act_id": "fin-20270101T233423Z",
+  "type": "FIN",
+  "result": "Expediente backup preparado; retarget main e integración condicionada requieren autorización individual",
+  "evidence": {
+    "comment": "https://github.com/mundoinformaticacanaria/whereis/pull/191#issuecomment-8293679347"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20270101T233406Z-191-expediente/inicio-20270101T233406Z.json"
+  }
+}
