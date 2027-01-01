@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-01T23:24:07Z",
+  "timestamp_canary": "2027-01-01T23:24:07+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270101T232407Z-188-syncadmision",
+  "act_id": "inicio-20270101T232407Z",
+  "type": "INICIO",
+  "result": "Admisión sincronización autorizada, comprobación de cauce Update branch",
+  "evidence": {
+    "authorization_time": "2027-01-01T23:22:48Z",
+    "expected_head": "805e0bea1b2ce65a482954dc623351812f4f99fc",
+    "main": "23dae090daecaa7596dc37f562e45fcbbc69ee20"
+  }
+}
