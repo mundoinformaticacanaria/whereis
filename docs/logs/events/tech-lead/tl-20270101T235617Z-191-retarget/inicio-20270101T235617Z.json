@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-01T23:56:17Z",
+  "timestamp_canary": "2027-01-01T23:56:17+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270101T235617Z-191-retarget",
+  "act_id": "inicio-20270101T235617Z",
+  "type": "INICIO",
+  "result": "Retarget normal191 a main autorizado, sin integración",
+  "evidence": {
+    "authorization_time": "2027-01-01T23:55:27Z",
+    "head": "3837edba4e4eacb9337d17e452a1b865e39f695a"
+  }
+}
