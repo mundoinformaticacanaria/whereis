@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-01T23:27:33Z",
+  "timestamp_canary": "2027-01-01T23:27:33+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270101T232658Z-188-qadelta",
+  "act_id": "fin-20270101T232733Z",
+  "type": "FIN",
+  "result": "Sincronización y CI propia revalidadas; handoff único QA documental nuevo SHA, sin integración",
+  "evidence": {
+    "head": "e6fe97bb90c3e9370fff88d3ffb619ac7ff87667",
+    "run": 53216033397
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20270101T232658Z-188-qadelta/inicio-20270101T232658Z.json"
+  }
+}
