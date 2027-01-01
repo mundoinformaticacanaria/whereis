@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-01T23:26:58Z",
+  "timestamp_canary": "2027-01-01T23:26:58+00:00",
+  "issue": 188,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270101T232658Z-188-qadelta",
+  "act_id": "inicio-20270101T232658Z",
+  "type": "INICIO",
+  "result": "Revalidar sincronización y formalizar QA independiente de nuevo SHA",
+  "evidence": {
+    "head": "e6fe97bb90c3e9370fff88d3ffb619ac7ff87667",
+    "run": 53216033397
+  }
+}
