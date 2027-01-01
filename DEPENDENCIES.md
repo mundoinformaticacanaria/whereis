@@ -17,6 +17,7 @@ contains no product data, network behavior, permissions, or location code.
 | Kotlin stdlib (APK runtime) | 2.3.10 | Maven Central | Apache-2.0 |
 | Kotlin stdlib and reflect (build classpath) | 2.0.21 | Maven Central | Apache-2.0 |
 | JetBrains annotations (build classpath) | 13.0 | Maven Central | Apache-2.0 |
+| Error Prone annotations (Kotlin JVM plugin classpath) | 2.27.0 | authorized local Maven copy of Maven Central artifact | Apache-2.0 |
 
 The AGP, Kotlin, stdlib, reflect, and annotations license declarations were
 read from their cached upstream POMs. The wrapper JAR is extracted from the
@@ -45,3 +46,47 @@ local generation source and does not establish upstream authenticity.
 These are build-time tools and are not bundled in the APK. This note records
 their declared licenses; it is not a blanket license audit of transitive
 build-tool artifacts.
+
+The pure JVM consent module uses Kotlin Gradle plugin and stdlib 2.3.10. Plugin
+resolution maps only `org.jetbrains.kotlin.jvm:2.3.10` to
+`org.jetbrains.kotlin:kotlin-gradle-plugin:2.3.10`. For its exact transitive
+`com.google.errorprone:error_prone_annotations:2.27.0` dependency, Gradle accepts
+an existing local Maven repository supplied as
+`-Dwhereis186OfflineRepo=file:///...`. The settings reject non-file URIs and
+missing directories; an exclusive content filter limits this repository to
+that exact group, module, and version. Google Maven and Maven Central remain the
+other declared repositories, and project repositories remain forbidden.
+
+Gradle's `:consent-domain:kotlinCompilerPluginClasspathMain` uses four
+additional Kotlin 2.3.10 modules from that same local file repository. The
+`dependencyResolutionManagement` exclusive filter is limited to these exact
+group/module/version coordinates; no other Kotlin version or module is routed
+there.
+
+| Kotlin 2.3.10 module | JAR SHA-256 | POM SHA-256 |
+| --- | --- | --- |
+| `kotlin-scripting-compiler-embeddable` | `72394f7f14b6a3b9afc2e1cc9dc17a1d9610357155b4cb9acc663a3b442ec290` | `036b0aaf14bed678c43b8ec15d01aa5c845a9fe923037abcaf44ca6960b7be4e` |
+| `kotlin-scripting-compiler-impl-embeddable` | `133a9ce185aa47d151a612f2cc5962d32b8ca605f8e227a1d7f1e1b09e26ee6e` | `3457823fc1d2955f0605593b9be9d65086f0c1a11e1b376df411f0aa27e402e5` |
+| `kotlin-scripting-common` | `7e9143d22c80b3d02c96982431b1c96ba091eff7bf4390ab4b8949ecee43f285` | `758bd7336e6b7d5270b706c280efaa7122b04fe716cf09996e1521590f330741` |
+| `kotlin-scripting-jvm` | `bf232a519af02952e101086fabd4884436257656c45db081783cac4b149664b7` | `83369b47da27423d0147e51987fb58e186e35adeca4140f17f2b0ebbbb983d37` |
+
+The authorized package evidence records valid Kotlin GPG signatures and
+Apache-2.0 POM declarations for these four artifacts. Their SHA-256 values
+were added explicitly to Gradle verification metadata; the hashes were not
+generated from the repository copy. No complete transitive license audit is
+claimed.
+
+The pre-existing plugin graph includes `kotlin-reflect:1.6.10`, noted in the
+handoff for CVE-2024-7254 when handling untrusted classes. This change only
+compiles this repository's own source and does not load untrusted classes; it
+does not claim to remove that dependency or eliminate its risk.
+
+The locally provisioned Error Prone JAR is 19,370 bytes with SHA-256
+`24c923372c58e35d0b9f16a028929bb9aedc77521867c274f2bd0735df5ba1f5`; this
+matches the reviewed JetBrains manifest and its SHA-1 matches Maven Central.
+Its 4,252-byte POM has SHA-256
+`4ca5a35d61235e16549ac346d1e34551cdf0fe27e84aa57e03cbeb255ea4e5da`, declares
+Apache-2.0, and names `error_prone_parent:2.27.0`. This is a declared license,
+not a complete transitive license audit. The JAR SHA-256 was added explicitly
+to `gradle/verification-metadata.xml`; it was not generated from the local
+copy.
