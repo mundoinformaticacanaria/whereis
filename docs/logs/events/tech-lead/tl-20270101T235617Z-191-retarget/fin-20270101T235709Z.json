@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-01T23:57:09Z",
+  "timestamp_canary": "2027-01-01T23:57:09+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270101T235617Z-191-retarget",
+  "act_id": "fin-20270101T235709Z",
+  "type": "FIN",
+  "result": "Retarget main realizado; STOP candidato sigue con padre rama antigua; sin QA/readiness/merge",
+  "evidence": {
+    "head": "3837edba4e4eacb9337d17e452a1b865e39f695a",
+    "base": "fd1243af58bf9beb5212f7a47fe6f14be5c914b0",
+    "candidate": "cfe5c19bea286ecd848884e73d8d3dedf0f63c31"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20270101T235617Z-191-retarget/inicio-20270101T235617Z.json"
+  }
+}
