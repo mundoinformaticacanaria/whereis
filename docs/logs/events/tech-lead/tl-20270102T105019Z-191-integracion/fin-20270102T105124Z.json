@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:51:24Z",
+  "timestamp_canary": "2027-01-02T10:51:24+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T105019Z-191-integracion",
+  "act_id": "fin-20270102T105124Z",
+  "type": "FIN",
+  "result": "COMPLETADO merge normal191; main/delta/reglas verificados, reservas intactas",
+  "evidence": {
+    "merge_commit": "dcf861e7e834b6616fa470f6e841da5e92b0a45d"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20270102T105019Z-191-integracion/inicio-20270102T105019Z.json"
+  }
+}
