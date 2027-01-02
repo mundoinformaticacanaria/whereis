@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:43:45Z",
+  "timestamp_canary": "2027-01-02T10:43:45+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T104345Z-191-syncadmision",
+  "act_id": "inicio-20270102T104345Z",
+  "type": "INICIO",
+  "result": "Admisión sincronización191 autorizada; verificación de cauce operativo",
+  "evidence": {
+    "authorization_time": "2027-01-02T10:42:34Z",
+    "head": "3837edba4e4eacb9337d17e452a1b865e39f695a"
+  }
+}
