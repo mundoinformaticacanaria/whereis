@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:47:09Z",
+  "timestamp_canary": "2027-01-02T10:47:09+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T104709Z-191-qadelta",
+  "act_id": "inicio-20270102T104709Z",
+  "type": "INICIO",
+  "result": "Revalidación sincronización191 y handoff QA del delta",
+  "evidence": {
+    "head": "feea8c668d05e10c1bc6aa547d4e27ecbc2fff7c",
+    "run": 53286486892
+  }
+}
