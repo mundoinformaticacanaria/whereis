@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:53:14Z",
+  "timestamp_canary": "2027-01-02T10:53:14+00:00",
+  "issue": 186,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T105314Z-186-consentexpediente",
+  "act_id": "inicio-20270102T105314Z",
+  "type": "INICIO",
+  "result": "Conciliar backup integrado y preparar expediente189 sin mutaciones",
+  "evidence": {
+    "main": "dcf861e7e834b6616fa470f6e841da5e92b0a45d",
+    "head189": "23215db86dfd82f802095c2e4f80698a4688c88f"
+  }
+}
