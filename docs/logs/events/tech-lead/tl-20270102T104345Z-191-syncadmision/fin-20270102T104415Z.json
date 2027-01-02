@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:44:15Z",
+  "timestamp_canary": "2027-01-02T10:44:15+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T104345Z-191-syncadmision",
+  "act_id": "fin-20270102T104415Z",
+  "type": "FIN",
+  "result": "Precondiciones sincronización191 validadas; endpoint ausente, handoff exacto a Dot; no mutación rama",
+  "evidence": {
+    "expected_head": "3837edba4e4eacb9337d17e452a1b865e39f695a",
+    "main": "fd1243af58bf9beb5212f7a47fe6f14be5c914b0"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20270102T104345Z-191-syncadmision/inicio-20270102T104345Z.json"
+  }
+}
