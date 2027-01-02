@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:48:24Z",
+  "timestamp_canary": "2027-01-02T10:48:24+00:00",
+  "issue": 191,
+  "role": "QA",
+  "intervention_id": "qa-20270102T104824Z-191-delta",
+  "act_id": "inicio",
+  "type": "INICIO",
+  "result": "QA documental del delta autorizado",
+  "evidence": [
+    "https://github.com/mundoinformaticacanaria/whereis/pull/191#issuecomment-8305072916"
+  ]
+}
