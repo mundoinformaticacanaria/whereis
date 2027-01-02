@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T00:01:14Z",
+  "timestamp_canary": "2027-01-02T00:01:14+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T000114Z-191-candidatodiag",
+  "act_id": "inicio-20270102T000114Z",
+  "type": "INICIO",
+  "result": "Diagnóstico read-only candidato persistente191",
+  "evidence": {
+    "candidate": "cfe5c19bea286ecd848884e73d8d3dedf0f63c31",
+    "head": "3837edba4e4eacb9337d17e452a1b865e39f695a"
+  }
+}
