@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:50:19Z",
+  "timestamp_canary": "2027-01-02T10:50:19+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T105019Z-191-integracion",
+  "act_id": "inicio-20270102T105019Z",
+  "type": "INICIO",
+  "result": "Integración191 condicionada autorizada, QA/CI revalidadas",
+  "evidence": {
+    "head": "feea8c668d05e10c1bc6aa547d4e27ecbc2fff7c",
+    "qa_comment": 8305099492
+  }
+}
