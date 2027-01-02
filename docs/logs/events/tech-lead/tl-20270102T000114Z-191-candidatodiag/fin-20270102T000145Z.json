@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T00:01:45Z",
+  "timestamp_canary": "2027-01-02T00:01:45+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T000114Z-191-candidatodiag",
+  "act_id": "fin-20270102T000145Z",
+  "type": "FIN",
+  "result": "Discrepancia candidato persiste; propuesta sincronización normal requiere autorización nuevo HEAD; sin mutaciones PR",
+  "evidence": {
+    "candidate": "cfe5c19bea286ecd848884e73d8d3dedf0f63c31"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20270102T000114Z-191-candidatodiag/inicio-20270102T000114Z.json"
+  }
+}
