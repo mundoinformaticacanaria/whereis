@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:47:24Z",
+  "timestamp_canary": "2027-01-02T10:47:24+00:00",
+  "issue": 191,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T104709Z-191-qadelta",
+  "act_id": "fin-20270102T104724Z",
+  "type": "FIN",
+  "result": "Sincronización/CI propia191 verificadas; handoff QA documental nuevo SHA sin merge",
+  "evidence": {
+    "comment": "https://github.com/mundoinformaticacanaria/whereis/pull/191#issuecomment-8305072916"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20270102T104709Z-191-qadelta/inicio-20270102T104709Z.json"
+  }
+}
