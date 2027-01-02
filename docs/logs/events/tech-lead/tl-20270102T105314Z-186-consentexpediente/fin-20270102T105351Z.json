@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "timestamp_utc": "2027-01-02T10:53:51Z",
+  "timestamp_canary": "2027-01-02T10:53:51+00:00",
+  "issue": 186,
+  "role": "TECH LEAD",
+  "intervention_id": "tl-20270102T105314Z-186-consentexpediente",
+  "act_id": "fin-20270102T105351Z",
+  "type": "FIN",
+  "result": "Expediente189 preparado; decisión conjunta retarget/sync/integración condicionada pendiente",
+  "evidence": {
+    "head189": "23215db86dfd82f802095c2e4f80698a4688c88f"
+  },
+  "references": {
+    "start_path": "docs/logs/events/tech-lead/tl-20270102T105314Z-186-consentexpediente/inicio-20270102T105314Z.json"
+  }
+}
